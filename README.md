@@ -5,7 +5,7 @@
 SpecX Boost scans your PC, applies documented Windows and driver tweaks you choose, and proves the result with a before/after benchmark. Every change is backed up first and can be undone in one click.
 
 🌐 **Website:** https://specx.app
-⬇️ **Download:** https://specx.app/download
+⬇️ **Download the installer:** https://specx.app/download
 💬 **Discord:** https://discord.gg/T2Rss6GP5z
 
 ## What's in it
@@ -30,7 +30,7 @@ SpecX Boost scans your PC, applies documented Windows and driver tweaks you choo
 
 - Windows 10 or 11, 64-bit
 - Administrator rights (tweaks change system settings)
-- No extra installs needed
+- No extra installs needed. The installer adds Start menu and desktop shortcuts, and you can uninstall from Apps & features (the uninstaller can also undo all tweaks)
 
 ## Safe by design
 
@@ -38,7 +38,7 @@ SpecX never touches game files or game memory and never turns off the Windows se
 
 ## "Windows protected your PC"
 
-SpecX is a new app and isn't code-signed yet, so Microsoft SmartScreen may warn you the first time you run it. Click **More info**, then **Run anyway**. Only download SpecX from specx.app or this page, and check the SHA-256 hash listed in each release if you want to be sure the file is genuine.
+SpecX is a new app and isn't code-signed yet, so Microsoft SmartScreen may warn you when you run the installer. Click **More info**, then **Run anyway**. Only download SpecX from specx.app or this page, and check the SHA-256 hash listed in each release if you want to be sure the file is genuine.
 
 ## Support
 

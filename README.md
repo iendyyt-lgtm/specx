@@ -5,7 +5,7 @@
 SpecX Boost scans your PC, applies documented Windows and driver tweaks you choose, and proves the result with a before/after benchmark. Every change is backed up first and can be undone in one click.
 
 🌐 **Website:** https://specx.app
-⬇️ **Download:** https://specx.app/download (or the [latest release](../../releases/latest))
+⬇️ **Download:** https://specx.app/download
 💬 **Discord:** https://discord.gg/T2Rss6GP5z
 
 ## What's in it

@@ -1,1 +1,1 @@
-f27a9f09756e23cf286f63edefd227288eabcf12dd47ec486ff48a5af714ecb7  SpecXBoost-v1.0.1.exe
+561ad20cb1ca41bdc08db62d08c727e9c1c4178697ef30a9b4ff05fa4cede875  SpecXBoost-v1.0.2.exe

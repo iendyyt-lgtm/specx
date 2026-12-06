@@ -1,1 +1,2 @@
 daf112312fd29249f661f0cd92d751535dd52e4a107de5dc9756a53960aac98e  SpecX Boost.exe (v1.0.3)
+9887c571528e608d2d259eb67238b3fc7d0d5c6f0a2d02e8a088bbb799b67aca  SpecX Boost Setup.exe (v1.0.4, testing)

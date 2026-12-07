@@ -1,1 +1,2 @@
 3bf0b0b866b79b1580a5266d01e467a9803ed23f5f3732737edad147ac3bc3f6  SpecX Boost Setup.exe (v1.2.4)
+1deff92603bc4724b62e4552b30dacfd3a9b2967fe005f49a9be336d311ec478  SpecX Boost Setup (test).exe (v1.3.0, testing)

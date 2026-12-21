@@ -12,7 +12,7 @@ SpecX Boost scans your PC, applies documented Windows and driver tweaks you choo
 
 **Free**
 - System scan, health check, live monitor and driver update check
-- 20 reversible tweaks with Safe, Competitive and Laptop presets
+- 27 reversible tweaks with Safe, Competitive and Laptop presets
 - Quick before/after benchmark with share card
 - Network tools: ping, jitter, packet loss, game-server region ping, DNS test and switch
 - BIOS check (XMP/EXPO, Resizable BAR, Secure Boot, TPM) with step guides
@@ -20,7 +20,7 @@ SpecX Boost scans your PC, applies documented Windows and driver tweaks you choo
 - Recommended in-game settings for popular games
 - Undo Center and a restore point before your first boost
 
-**Pro** ($4.99/month, $29.99/year or $59 lifetime, at [specx.app](https://specx.app/#pricing))
+**Pro** ($4.99/month, $29.99/year or $59.99 lifetime, at [specx.app](https://specx.app/#pricing))
 - Auto-Boost game profiles
 - In-game FPS benchmark (average FPS, 1% lows) with history
 - NVIDIA Low Latency Mode, max-performance power state and more
@@ -34,7 +34,7 @@ SpecX Boost scans your PC, applies documented Windows and driver tweaks you choo
 
 ## Safe by design
 
-SpecX never touches game files or game memory and never turns off the Windows security features that Vanguard, FACEIT or Easy Anti-Cheat depend on.
+SpecX never touches game memory or game program files. With Pro you can choose to change a game's own video settings file, and SpecX backs it up first. It never turns off the Windows security features that Vanguard, FACEIT or Easy Anti-Cheat depend on.
 
 ## "Windows protected your PC"
 
